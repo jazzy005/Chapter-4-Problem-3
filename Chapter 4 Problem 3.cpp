@@ -28,6 +28,7 @@ Requirements:
 */
 #include <iostream>
 #include <iomanip>
+
 using namespace std;
 int main()
 
@@ -38,7 +39,7 @@ int main()
 	// The display menu and ask for choice
 	cout << "Welcome to my Geometry Calculator. I am here to help! <3" << endl;
 	cout << "Press Enter to continue." << endl;
-	getchar();
+	cin.ignore();
 	cout << "Pick one that best fits your needs.<3" << endl;
 	cout << "1. Calculate the Area of a Circle" << endl;
 	cout << "2. Calculate the Area of a Rectangle" << endl;
@@ -55,11 +56,11 @@ int main()
 	// Calculations
 	else {
 		switch (choice) {
-		case 1: // Cirle
-			cout << "Please enter the radius of the cirle: ";
+		case 1: // Circle
+			cout << "Please enter the radius of the Circle: ";
 			cin >> radius;
 			if (radius < 0) {
-				cout << "Oh no that was worrg. Negative values are not accpted.";
+				cout << "Oh no that was wrong. Negative values are not accpted.";
 			}else {
 				area = PI * radius * radius;
 				cout << "The area of the circle is: " << area << endl;
@@ -72,7 +73,7 @@ int main()
 			cout << "Please enter the width of the rectangle: ";
 			cin >> width;
 			if (length < 0 or width < 0) {
-				cout << "Oh no that was worrg.Negative values are not accpted.";
+				cout << "Oh no that was wrong.Negative values are not accpted.";
 			}else {
 				area = length * width;
 				cout << " The are of the rectangle is: " << area << endl;
@@ -85,7 +86,7 @@ int main()
 			cout << "Please enter the height of the triangle: ";
 			cin >> height;
 			if (base < 0 or height < 0) {
-				cout<< "Oh no that was worrg.Negative values are not accpted.";
+				cout<< "Oh no that was wrong.Negative values are not accpted.";
 			}
 			else {
 				area = base * height * 0.5;

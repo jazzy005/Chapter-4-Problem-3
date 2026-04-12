@@ -38,7 +38,7 @@ int main()
 	// The display menu and ask for choice
 	cout << "Welcome to my Geometry Calculator. I am here to help! <3" << endl;
 	cout << "Press Enter to continue." << endl;
-	getchar();
+	cin.ignore();
 	cout << "Pick one that best fits your needs.<3" << endl;
 	cout << "1. Calculate the Area of a Circle" << endl;
 	cout << "2. Calculate the Area of a Rectangle" << endl;
@@ -47,7 +47,7 @@ int main()
 	cin >> choice;
 	// input choices
 	if (choice < 1 or choice>4) {
-		cout << "Oh no that was worrg. Please enter a number between 1 and 4." << endl;
+		cout << "Oh no that was wrong. Please enter a number between 1 and 4." << endl;
 	}
 	else if (choice == 4) {
 		cout << "Program is now closing see you again soon:)" << endl;
